@@ -77,14 +77,14 @@ const theme = createTheme({
           borderRadius: 10,
           padding: '10px 24px',
           fontSize: '0.875rem',
-          '&.MuiButton-containedPrimary': {
-            background: 'linear-gradient(135deg, #6C5CE7 0%, #00B4D8 100%)',
-            color: '#FFFFFF',
-            boxShadow: '0 4px 14px rgba(108, 92, 231, 0.25)',
-            '&:hover': {
-              background: 'linear-gradient(135deg, #7D6FEA 0%, #22C1DE 100%)',
-              boxShadow: '0 6px 20px rgba(108, 92, 231, 0.35)',
-            },
+        },
+        containedPrimary: {
+          background: 'linear-gradient(135deg, #6C5CE7 0%, #00B4D8 100%)',
+          color: '#FFFFFF',
+          boxShadow: '0 4px 14px rgba(108, 92, 231, 0.25)',
+          '&:hover': {
+            background: 'linear-gradient(135deg, #7D6FEA 0%, #22C1DE 100%)',
+            boxShadow: '0 6px 20px rgba(108, 92, 231, 0.35)',
           },
         },
       },
